@@ -1,5 +1,5 @@
 # Modern Day Perceptron
-
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/7dd3f94d-c66c-47e7-aee0-bf034c8df157" />  
 A simple perceptron implementation that learns to classify shapes (circles vs squares) using pixel data.
 
 ## What It Does
