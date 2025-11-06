@@ -1,7 +1,8 @@
 # Modern Day Perceptron
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/7dd3f94d-c66c-47e7-aee0-bf034c8df157" />  
-A simple perceptron implementation that learns to classify shapes (circles vs squares) using pixel data.
-
+A simple perceptron implementation that learns to classify shapes (circles vs squares) using pixel data. 
+ 
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/7dd3f94d-c66c-47e7-aee0-bf034c8df157" /> 
+ 
 ## What It Does
 
 Trains a basic neural network (perceptron) to distinguish between circles and squares in 20x20 pixel images.
